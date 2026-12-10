@@ -4,6 +4,8 @@ An interactive healthcare analytics project examining Medicare Advantage enrollm
 
 **[Explore the interactive Tableau dashboard](https://public.tableau.com/views/FL_Medicare_Project/FloridaMAMarketOverview)**
 
+![Florida Medicare Advantage dashboard](dashboard.webp)
+
 ## Business objective
 
 Understand how Florida's Medicare Advantage market changed between November 2025 and November 2026, and identify opportunities for further analysis of carrier performance and county-level competition.
@@ -48,3 +50,13 @@ Enrollment increased from 2,993,184 to 3,072,100, a net increase of 78,916. Huma
 ## About the author
 
 Jonathan Beltran — data analytics portfolio project combining Medicare industry experience with SQL, business analysis and data visualization.
+
+## Repository files
+
+- [SQL scripts](sql/) — six phases of the original BigQuery workflow (24 queries).
+- [Prepared enrollment dataset](medicare_advantage_2025_2026.csv)
+- [Tableau packaged workbook](FL_Medicare_Project.twbx)
+
+Run the SQL phases in numerical order after importing the original CMS source tables into BigQuery. Replace the project and dataset identifiers with your own. The prepared CSV is the dashboard input, not a replacement for the original raw tables.
+
+Missing enrollment values are excluded from reported totals; company growth comparisons require reported enrollment in both years. The historical mapping uses MAX to select a parent per contract, so ambiguous historical mappings warrant review before reuse.
